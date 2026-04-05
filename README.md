@@ -45,7 +45,7 @@ Swagger UI available at: `http://localhost:8000/docs`
 ---
 
 ## Project Structure
-
+```
 app/
 ├── main.py               # App setup, exception handlers, router registration
 ├── config.py             # Env variables via pydantic-settings
@@ -55,7 +55,7 @@ app/
 ├── routers/              # Route handlers (thin, just call services)
 ├── services/             # All business logic lives here
 └── dependencies/         # Auth (JWT decode) and RBAC (require_role factory)
-
+```
 ---
 
 ## API Overview
